@@ -2,7 +2,7 @@
 
 Soy Mar Caparrós Guitart, AI Automation Engineer junior. Bulb es mi taller de proyectos: aquí convierto ideas que resuelven un problema real en herramientas con IA que ayudan a las personas.
 
-Las ideas son mías y la IA las ejecuta: el código lo escribe Claude Code.
+Yo tengo las ideas, la IA las construye: el código lo escribe Claude Code.
 
 ## Proyectos
 
