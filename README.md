@@ -8,7 +8,7 @@ Yo tengo las ideas, la IA las construye: el código lo escribe Claude Code.
 
 | Proyecto | Qué hace | Estado |
 | --- | --- | --- |
-| [Horma](https://github.com/mcaparrosgu/Horma-jobs) | Recomienda ofertas de empleo, explica por qué encajan y prepara un CV y una carta que la persona aprueba y descarga | Proyecto final del bootcamp; en pruebas con datos inventados |
+| [Horma](https://github.com/mcaparrosgu/Horma-jobs) | Recomienda ofertas de empleo, explica por qué encajan y prepara un CV y una carta que la persona aprueba y descarga | Proyecto final del bootcamp; en pruebas con mis datos |
 | [Jobs](https://github.com/mcaparrosgu/jobs) | Recoge ofertas de 13 fuentes con n8n, las filtra y sigue las respuestas de las empresas | En uso, en mi propia búsqueda |
 | [Recordatorios de citas](https://github.com/mcaparrosgu/recordatorios-citas) | Prepara cada mañana los recordatorios de WhatsApp de una clínica de fisioterapia canina | En pruebas, para una clienta real |
 | [TuneHop](https://github.com/mcaparrosgu/tunehop-app) | Copia playlists de Spotify a TIDAL | En desarrollo; [se puede probar](https://tunehop.vercel.app) |
