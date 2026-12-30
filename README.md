@@ -20,6 +20,6 @@ Yo tengo las ideas, la IA las construye: el código lo escribe Claude Code.
 - **Que falle bien.** Si algo se rompe, avisa.
 - **Primero la especificación, después el código.** Qué debe hacer la herramienta y con qué límites.
 
-Vengo de la publicidad creativa y de más de 7 años en operaciones sanitarias. En noviembre de 2026 terminé el bootcamp de AI Engineering de Neoland. Busco mi primer puesto de automatización o implementación con IA, 100 % en remoto.
+Estudié publicidad creativa y tengo más de 7 años de experiencia en operaciones sanitarias. En noviembre de 2026 terminé el bootcamp de AI Engineering de Neoland. Busco mi primer puesto de automatización o implementación con IA, 100 % en remoto.
 
 [Portfolio](https://bulb-lab.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/mar-caparr%C3%B3s-guitart/)
